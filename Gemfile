@@ -44,6 +44,10 @@ group :development, :test do
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
+
+  gem "rspec-rails", "~> 8.0"
 end
 
-gem "rspec", "~> 3.13"
+gem "dry-monads", "~> 1.9"
+
+gem "pry", "~> 0.15.2"
