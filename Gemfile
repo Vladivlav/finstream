@@ -46,8 +46,10 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 
   gem "rspec-rails", "~> 8.0"
+  gem "pry", "~> 0.15.2"
+  gem "factory_bot_rails", "~> 6.5"
 end
 
 gem "dry-monads", "~> 1.9"
 
-gem "pry", "~> 0.15.2"
+gem "redis", "~> 5.4"
