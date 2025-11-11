@@ -2,6 +2,9 @@ require_relative "boot"
 
 require "rails/all"
 
+require_relative "../app/middleware/rate_limiter"
+require_relative "../app/middleware/rate_login_limiter"
+
 # Require the gems listed in Gemfile, including any gems
 # you've limited to :test, :development, or :production.
 Bundler.require(*Rails.groups)
@@ -28,5 +31,7 @@ module Finstream
     # Middleware like session, flash, cookies can be added back manually.
     # Skip views, helpers and assets when generating a new resource.
     config.api_only = true
+    config.middleware.use RateLimiter
+    config.middleware.use RateLimiterLogin
   end
 end
