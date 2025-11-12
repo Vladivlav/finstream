@@ -1,13 +1,17 @@
 module Entries
   module Commands
-    class CreateForDeposit
+    class CreateForRefund
       include Dry::Monads[:result]
 
       def initialize(params)
         @params = params
       end
 
-      def call
+      def self.call(fin_transaction)
+        new(fin_transaction).call
+      end
+
+      def call(fin_transaction)
       end
 
       private

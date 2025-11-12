@@ -22,6 +22,8 @@ module FinTransactions
           fin_transaction.entries << entries
           Success(fin_transaction)
         end
+      rescue ActiveRecord::RecordInvalid => e
+        Failure(e)
       end
 
       private
