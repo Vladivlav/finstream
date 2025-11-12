@@ -53,3 +53,5 @@ end
 gem "dry-monads", "~> 1.9"
 
 gem "redis", "~> 5.4"
+
+gem "ruby-progressbar", "~> 1.13"
