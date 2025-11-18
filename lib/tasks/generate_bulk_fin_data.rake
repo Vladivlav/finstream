@@ -1,6 +1,6 @@
 namespace :generate do
   desc "Генерирует N финтранзакций и проводки через insert_all"
-  task :bulk_fin_data, [:count, :batch_size] => :environment do |_, args|
+  task :bulk_fin_data, [ :count, :batch_size ] => :environment do |_, args|
     count = args[:count].to_i
     batch_size = args[:batch_size].to_i.nonzero? || 2000
 

@@ -1,6 +1,6 @@
-require 'parallel'
-require 'concurrent'
-require 'ruby-progressbar'
+require "parallel"
+require "concurrent"
+require "ruby-progressbar"
 
 module Generator
   class FinData

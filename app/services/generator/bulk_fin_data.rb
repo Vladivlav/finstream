@@ -1,5 +1,5 @@
-require 'ruby-progressbar'
-require 'parallel'
+require "ruby-progressbar"
+require "parallel"
 
 module Generator
   class BulkFinData
